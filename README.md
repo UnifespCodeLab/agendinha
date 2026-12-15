@@ -1,7 +1,7 @@
 # 🏥 Agendinha
 
 <p align="center">
-  <img src="front/public/images/agendinha_logo.png" alt="Logo Agendinha" width="220" />
+  <img src="https://raw.githubusercontent.com/UnifespCodeLab/agendinha-web/main/public/images/agendinha_logo.png" alt="Logo Agendinha" width="220" />
 </p>
 
 <p align="center">
