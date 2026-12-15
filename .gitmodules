@@ -1,6 +1,8 @@
 [submodule "front"]
 	path = front
 	url = https://github.com/UnifespCodeLab/agendinha-web.git
+	branch = main
 [submodule "back"]
 	path = back
 	url = https://github.com/UnifespCodeLab/agendinha-backend-simple
+	branch = main
